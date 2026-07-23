@@ -33,4 +33,4 @@ Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları i
 
 1. Depoyu klonlayın:
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/MSFT-LSTM-Prediction.git](https://github.com/veridisquo21/MSFT-LSTM-Prediction.git)
+   git clone [https://github.com/veridisquo21/MSFT-LSTM-Prediction.git](https://github.com/veridisquo21/MSFT-LSTM-Prediction.git)
